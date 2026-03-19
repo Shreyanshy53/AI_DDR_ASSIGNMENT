@@ -4,7 +4,8 @@ import * as pdfjsLib from "pdfjs-dist";
 pdfjsLib.GlobalWorkerOptions.workerSrc = "/pdf.worker.min.mjs";
 
 // ─── Hardcoded API Key ────────────────────────────────────────────────────────
-const GEMINI_API_KEY = "AIzaSyCjhDVVm4cdRP9AEhj8AmvpU8bKOfSRf90";
+
+const GEMINI_API_KEY = import.meta.env.VITE_GEMINI_API_KEY;
 
 const injectGlobalStyles = () => {
   if (document.getElementById("ddr-global")) return;
